@@ -7,6 +7,30 @@
     android:layout_height="match_parent"
     tools:context=".ShowBusActivity">
 
+    <LinearLayout
+        android:id="@+id/llCautare"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent">
+
+        <EditText
+            android:id="@+id/etCautaLinie"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="@string/hint_cauta_linie"
+            android:inputType="text" />
+
+        <Button
+            android:id="@+id/btnCautaLinie"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="@string/btn_cauta" />
+    </LinearLayout>
+
     <ListView
         android:id="@+id/lvAutobuze"
         android:layout_width="0dp"
@@ -14,6 +38,6 @@
         app:layout_constraintBottom_toBottomOf="parent"
         app:layout_constraintEnd_toEndOf="parent"
         app:layout_constraintStart_toStartOf="parent"
-        app:layout_constraintTop_toTopOf="parent" />
+        app:layout_constraintTop_toBottomOf="@id/llCautare" />
 
 </androidx.constraintlayout.widget.ConstraintLayout>

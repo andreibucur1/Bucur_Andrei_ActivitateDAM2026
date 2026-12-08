@@ -3,7 +3,14 @@ package com.example.seminar3;
 import android.os.Parcel;
 import android.os.Parcelable;
 
+import androidx.room.Entity;
+import androidx.room.Ignore;
+import androidx.room.PrimaryKey;
+
+@Entity(tableName = "autobuze")
 public class Autobuz implements Parcelable {
+    @PrimaryKey(autoGenerate = true)
+    private int id;
     private String linie;
     private int numarLocuri;
     private String producator;
@@ -17,7 +24,9 @@ public class Autobuz implements Parcelable {
         this.areAerConditionat = areAerConditionat;
     }
 
+    @Ignore
     protected Autobuz(Parcel in) {
+        id = in.readInt();
         linie = in.readString();
         numarLocuri = in.readInt();
         producator = in.readString();
@@ -26,6 +35,7 @@ public class Autobuz implements Parcelable {
 
     @Override
     public void writeToParcel(Parcel dest, int flags) {
+        dest.writeInt(id);
         dest.writeString(linie);
         dest.writeInt(numarLocuri);
         dest.writeString(producator);
@@ -49,6 +59,8 @@ public class Autobuz implements Parcelable {
         }
     };
 
+    public int getId() { return id; }
+    public void setId(int id) { this.id = id; }
     public String getLinie() { return linie; }
     public int getNumarLocuri() { return numarLocuri; }
     public String getProducator() { return producator; }

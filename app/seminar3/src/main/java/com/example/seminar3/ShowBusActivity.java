@@ -4,7 +4,10 @@ import android.content.Intent;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.AdapterView;
+import android.widget.Button;
+import android.widget.EditText;
 import android.widget.ListView;
+import android.widget.Toast;
 
 import androidx.activity.EdgeToEdge;
 import androidx.annotation.Nullable;
@@ -32,13 +35,27 @@ public class ShowBusActivity extends AppCompatActivity {
             return insets;
         });
 
-        Bundle bundle = getIntent().getExtras();
         ListView lv = findViewById(R.id.lvAutobuze);
-        lista = bundle.getParcelableArrayList("lista");
+        //aici adaugam din db
+        lista = new ArrayList<>(AppDatabase.getInstance(this).autobuzDAO().getAll());
 
         adapter = new AutobuzAdapter(this, R.layout.adapter, lista);
         lv.setAdapter(adapter);
 
+        EditText etCautaLinie = findViewById(R.id.etCautaLinie);
+        Button btnCautaLinie = findViewById(R.id.btnCautaLinie);
+        btnCautaLinie.setOnClickListener(new View.OnClickListener() {
+            @Override
+            public void onClick(View v) {
+                String linie = etCautaLinie.getText().toString();
+                Autobuz gasit = AppDatabase.getInstance(ShowBusActivity.this).autobuzDAO().getByLinie(linie);
+                if (gasit == null) {
+                    Toast.makeText(ShowBusActivity.this, R.string.autobuz_negasit, Toast.LENGTH_SHORT).show();
+                } else {
+                    Toast.makeText(ShowBusActivity.this, gasit.toString(), Toast.LENGTH_LONG).show();
+                }
+            }
+        });
 
         lv.setOnItemClickListener(new AdapterView.OnItemClickListener() {
             @Override
@@ -55,6 +72,7 @@ public class ShowBusActivity extends AppCompatActivity {
         lv.setOnItemLongClickListener(new AdapterView.OnItemLongClickListener() {
             @Override
             public boolean onItemLongClick(AdapterView<?> parent, View view, int position, long id) {
+                AppDatabase.getInstance(ShowBusActivity.this).autobuzDAO().delete(lista.get(position));
                 lista.remove(position);
                 adapter.notifyDataSetChanged();
                 trimiteListaInapoi();

@@ -82,6 +82,14 @@ public class AdaugaAutobuzActivity extends AppCompatActivity {
 
         Autobuz autobuz = new Autobuz(linie, numarLocuri, producator, areAerConditionat);
 
+        if (!getIntent().hasExtra("autobuz")) {
+            AppDatabase.getInstance(this).autobuzDAO().insert(autobuz);
+        } else {
+            Autobuz vechi = getIntent().getParcelableExtra("autobuz");
+            autobuz.setId(vechi.getId());
+            AppDatabase.getInstance(this).autobuzDAO().update(autobuz);
+        }
+
         Bundle bundle = new Bundle();
         bundle.putParcelable("autobuz", autobuz);
         Intent it = new Intent();

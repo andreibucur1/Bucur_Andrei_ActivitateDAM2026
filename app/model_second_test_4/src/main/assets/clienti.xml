@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<banca nume="BancaDAM">
+    <client id="1">
+        <nume>Popescu Ion</nume>
+        <oras>Bucuresti</oras>
+        <varsta>34</varsta>
+        <sold>12500.50</sold>
+        <activ>true</activ>
+    </client>
+    <client id="2">
+        <nume>Ionescu Maria</nume>
+        <oras>Cluj</oras>
+        <varsta>28</varsta>
+        <sold>800</sold>
+        <activ>true</activ>
+    </client>
+    <client id="3">
+        <nume>Georgescu Andrei</nume>
+        <oras>Iasi</oras>
+        <varsta>45</varsta>
+        <sold>30200.75</sold>
+        <activ>false</activ>
+    </client>
+    <client id="4">
+        <nume>Dumitrescu Elena</nume>
+        <oras>Bucuresti</oras>
+        <varsta>52</varsta>
+        <sold>150</sold>
+        <activ>true</activ>
+    </client>
+    <client id="5">
+        <nume>Marinescu Radu</nume>
+        <varsta>39</varsta>
+        <sold>4300.25</sold>
+        <activ>false</activ>
+    </client>
+    <client id="6">
+        <nume>Vasilescu Ioana</nume>
+        <oras>Cluj</oras>
+        <varsta>23</varsta>
+        <sold>9999.99</sold>
+        <activ>true</activ>
+    </client>
+    <client id="7">
+        <nume>Stan Mihai</nume>
+        <oras>Timisoara</oras>
+        <varsta>61</varsta>
+        <sold>20000</sold>
+        <activ>true</activ>
+    </client>
+</banca>

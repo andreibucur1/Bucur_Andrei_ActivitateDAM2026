@@ -1,0 +1,62 @@
+{
+  "banca": {
+    "-nume": "BancaDAM",
+    "client": [
+      {
+        "-id": "1",
+        "nume": "Popescu Ion",
+        "oras": "Bucuresti",
+        "varsta": 34,
+        "sold": 12500.50,
+        "activ": true
+      },
+      {
+        "-id": "2",
+        "nume": "Ionescu Maria",
+        "oras": "Cluj",
+        "varsta": 28,
+        "sold": 800,
+        "activ": true
+      },
+      {
+        "-id": "3",
+        "nume": "Georgescu Andrei",
+        "oras": "Iasi",
+        "varsta": 45,
+        "sold": 30200.75,
+        "activ": false
+      },
+      {
+        "-id": "4",
+        "nume": "Dumitrescu Elena",
+        "oras": "Bucuresti",
+        "varsta": 52,
+        "sold": 150,
+        "activ": true
+      },
+      {
+        "-id": "5",
+        "nume": "Marinescu Radu",
+        "varsta": 39,
+        "sold": 4300.25,
+        "activ": false
+      },
+      {
+        "-id": "6",
+        "nume": "Vasilescu Ioana",
+        "oras": "Cluj",
+        "varsta": 23,
+        "sold": 9999.99,
+        "activ": true
+      },
+      {
+        "-id": "7",
+        "nume": "Stan Mihai",
+        "oras": "Timisoara",
+        "varsta": 61,
+        "sold": 20000,
+        "activ": true
+      }
+    ]
+  }
+}

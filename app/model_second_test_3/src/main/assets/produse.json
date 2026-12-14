@@ -1,0 +1,54 @@
+{
+  "magazin": {
+    "-nume": "TechShop",
+    "produs": [
+      {
+        "-id": "1",
+        "denumire": "Laptop Lenovo IdeaPad",
+        "categorie": "Laptopuri",
+        "pret": 3499.99,
+        "inStoc": true,
+        "etichete": ["gaming", "15 inch"]
+      },
+      {
+        "-id": "2",
+        "denumire": "Mouse Logitech",
+        "categorie": "Periferice",
+        "pret": 120,
+        "inStoc": true,
+        "etichete": "wireless"
+      },
+      {
+        "-id": "3",
+        "denumire": "Monitor Dell 27",
+        "categorie": "Monitoare",
+        "pret": 1250.50,
+        "inStoc": false,
+        "etichete": ["4K", "IPS", "HDMI"]
+      },
+      {
+        "-id": "4",
+        "denumire": "Tastatura Razer",
+        "categorie": "Periferice",
+        "pret": 450.75,
+        "inStoc": true
+      },
+      {
+        "-id": "5",
+        "denumire": "Telefon Samsung Galaxy",
+        "categorie": "Telefoane",
+        "pret": 2899,
+        "inStoc": true,
+        "etichete": "5G"
+      },
+      {
+        "-id": "6",
+        "denumire": "Casti Sony",
+        "categorie": "Audio",
+        "pret": 899.90,
+        "inStoc": false,
+        "etichete": []
+      }
+    ]
+  }
+}

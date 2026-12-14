@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<magazin nume="TechShop">
+    <produs id="1">
+        <denumire>Laptop Lenovo IdeaPad</denumire>
+        <categorie>Laptopuri</categorie>
+        <pret>3499.99</pret>
+        <inStoc>true</inStoc>
+        <etichete>
+            <eticheta>gaming</eticheta>
+            <eticheta>15 inch</eticheta>
+        </etichete>
+    </produs>
+    <produs id="2">
+        <denumire>Mouse Logitech</denumire>
+        <categorie>Periferice</categorie>
+        <pret>120</pret>
+        <inStoc>true</inStoc>
+        <etichete>
+            <eticheta>wireless</eticheta>
+        </etichete>
+    </produs>
+    <produs id="3">
+        <denumire>Monitor Dell 27</denumire>
+        <categorie>Monitoare</categorie>
+        <pret>1250.50</pret>
+        <inStoc>false</inStoc>
+        <etichete>
+            <eticheta>4K</eticheta>
+            <eticheta>IPS</eticheta>
+            <eticheta>HDMI</eticheta>
+        </etichete>
+    </produs>
+    <produs id="4">
+        <denumire>Tastatura Razer</denumire>
+        <categorie>Periferice</categorie>
+        <pret>450.75</pret>
+        <inStoc>true</inStoc>
+    </produs>
+    <produs id="5">
+        <denumire>Telefon Samsung Galaxy</denumire>
+        <categorie>Telefoane</categorie>
+        <pret>2899</pret>
+        <inStoc>true</inStoc>
+        <etichete>
+            <eticheta>5G</eticheta>
+        </etichete>
+    </produs>
+    <produs id="6">
+        <denumire>Casti Sony</denumire>
+        <categorie>Audio</categorie>
+        <pret>899.90</pret>
+        <inStoc>false</inStoc>
+        <etichete/>
+    </produs>
+</magazin>

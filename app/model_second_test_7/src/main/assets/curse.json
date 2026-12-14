@@ -1,0 +1,15 @@
+{
+  "aeroport": {
+    "-nume": "OtopeniDAM",
+    "cursa": [
+      { "-id": "1", "destinatie": "Paris", "companie": "TAROM", "durata": 190, "pret": 450, "directa": true },
+      { "-id": "2", "destinatie": "Londra", "companie": "WizzAir", "durata": 210, "pret": 320.50, "directa": true },
+      { "-id": "3", "destinatie": "Roma", "companie": "Ryanair", "durata": 135, "pret": 199, "directa": true },
+      { "-id": "4", "destinatie": "Madrid", "companie": "WizzAir", "pret": 280, "directa": false },
+      { "-id": "5", "destinatie": "Viena", "companie": "TAROM", "durata": 100, "pret": 150.75, "directa": true },
+      { "-id": "6", "destinatie": "Berlin", "companie": "Ryanair", "durata": 150, "pret": 89, "directa": true },
+      { "-id": "7", "destinatie": "Dubai", "companie": "Emirates", "durata": 330, "pret": 1200, "directa": false },
+      { "-id": "8", "destinatie": "Atena", "companie": "Aegean", "durata": 125, "pret": 210, "directa": true }
+    ]
+  }
+}

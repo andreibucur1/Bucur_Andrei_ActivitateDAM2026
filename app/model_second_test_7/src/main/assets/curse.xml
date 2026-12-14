@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aeroport nume="OtopeniDAM">
+    <cursa id="1">
+        <destinatie>Paris</destinatie>
+        <companie>TAROM</companie>
+        <durata>190</durata>
+        <pret>450</pret>
+        <directa>true</directa>
+    </cursa>
+    <cursa id="2">
+        <destinatie>Londra</destinatie>
+        <companie>WizzAir</companie>
+        <durata>210</durata>
+        <pret>320.50</pret>
+        <directa>true</directa>
+    </cursa>
+    <cursa id="3">
+        <destinatie>Roma</destinatie>
+        <companie>Ryanair</companie>
+        <durata>135</durata>
+        <pret>199</pret>
+        <directa>true</directa>
+    </cursa>
+    <cursa id="4">
+        <destinatie>Madrid</destinatie>
+        <companie>WizzAir</companie>
+        <pret>280</pret>
+        <directa>false</directa>
+    </cursa>
+    <cursa id="5">
+        <destinatie>Viena</destinatie>
+        <companie>TAROM</companie>
+        <durata>100</durata>
+        <pret>150.75</pret>
+        <directa>true</directa>
+    </cursa>
+    <cursa id="6">
+        <destinatie>Berlin</destinatie>
+        <companie>Ryanair</companie>
+        <durata>150</durata>
+        <pret>89</pret>
+        <directa>true</directa>
+    </cursa>
+    <cursa id="7">
+        <destinatie>Dubai</destinatie>
+        <companie>Emirates</companie>
+        <durata>330</durata>
+        <pret>1200</pret>
+        <directa>false</directa>
+    </cursa>
+    <cursa id="8">
+        <destinatie>Atena</destinatie>
+        <companie>Aegean</companie>
+        <durata>125</durata>
+        <pret>210</pret>
+        <directa>true</directa>
+    </cursa>
+</aeroport>

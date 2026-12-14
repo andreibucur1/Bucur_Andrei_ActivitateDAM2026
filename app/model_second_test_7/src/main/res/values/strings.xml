@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">model_second_test_7</string>
+    <string name="incarca_fisier">Incarca fisier</string>
+    <string name="salveaza_date">Salveaza date</string>
+    <string name="afiseaza">Afiseaza</string>
+    <string name="actualizeaza">Actualizeaza</string>
+    <string name="incarca_datele">Incarca datele</string>
+    <string name="json">JSON</string>
+</resources>

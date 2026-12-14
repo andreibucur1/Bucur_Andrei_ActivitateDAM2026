@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<agentie nume="ImoDAM">
+    <apartament id="1">
+        <adresa>Str. Victoriei 10</adresa>
+        <zona>Centru</zona>
+        <camere>2</camere>
+        <pret>95000</pret>
+        <mobilat>true</mobilat>
+    </apartament>
+    <apartament id="2">
+        <adresa>Bd. Iuliu Maniu 5</adresa>
+        <zona>Militari</zona>
+        <camere>3</camere>
+        <pret>72000.50</pret>
+        <mobilat>false</mobilat>
+    </apartament>
+    <apartament id="3">
+        <adresa>Str. Aviatorilor 22</adresa>
+        <zona>Nord</zona>
+        <camere>4</camere>
+        <pret>210000</pret>
+        <mobilat>true</mobilat>
+    </apartament>
+    <apartament id="4">
+        <adresa>Str. Florilor &amp; Lalelelor 7</adresa>
+        <camere>1</camere>
+        <pret>45000</pret>
+        <mobilat>false</mobilat>
+    </apartament>
+    <apartament id="5">
+        <adresa>Calea Dorobanti 30</adresa>
+        <zona>Centru</zona>
+        <camere>3</camere>
+        <pret>185500.75</pret>
+        <mobilat>true</mobilat>
+    </apartament>
+    <apartament id="6">
+        <adresa>Str. Pacii 3</adresa>
+        <zona>Militari</zona>
+        <camere>2</camere>
+        <pret>68000</pret>
+        <mobilat>false</mobilat>
+    </apartament>
+    <apartament id="7">
+        <adresa>Bd. Unirii 15</adresa>
+        <zona>Centru</zona>
+        <camere>5</camere>
+        <pret>320000</pret>
+        <mobilat>true</mobilat>
+    </apartament>
+    <apartament id="8">
+        <adresa>Str. Teiului 8</adresa>
+        <zona>Nord</zona>
+        <camere>2</camere>
+        <pret>99000.99</pret>
+        <mobilat>true</mobilat>
+    </apartament>
+</agentie>

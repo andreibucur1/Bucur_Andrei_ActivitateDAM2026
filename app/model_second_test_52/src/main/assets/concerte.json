@@ -1,0 +1,70 @@
+{
+  "festival": {
+    "-nume": "MuzicaDAM",
+    "concert": [
+      {
+        "-id": "1",
+        "artist": "Smiley",
+        "oras": "Bucuresti",
+        "locuri": 5000,
+        "pret": 150,
+        "epuizat": false
+      },
+      {
+        "-id": "2",
+        "artist": "Vama",
+        "oras": "Cluj",
+        "locuri": 3000,
+        "pret": 120.50,
+        "epuizat": false
+      },
+      {
+        "-id": "3",
+        "artist": "Holograf",
+        "oras": "Iasi",
+        "pret": 90,
+        "epuizat": true
+      },
+      {
+        "-id": "4",
+        "artist": "Carla's Dreams",
+        "oras": "Bucuresti",
+        "locuri": 8000,
+        "pret": 250,
+        "epuizat": true
+      },
+      {
+        "-id": "5",
+        "artist": "Subcarpati",
+        "oras": "Timisoara",
+        "locuri": 1500,
+        "pret": 80,
+        "epuizat": false
+      },
+      {
+        "-id": "6",
+        "artist": "Delia",
+        "oras": "Cluj",
+        "locuri": 2500,
+        "pret": 200.75,
+        "epuizat": false
+      },
+      {
+        "-id": "7",
+        "artist": "Irina Rimes",
+        "oras": "Bucuresti",
+        "locuri": 6000,
+        "pret": 300,
+        "epuizat": true
+      },
+      {
+        "-id": "8",
+        "artist": "The Motans",
+        "oras": "Constanta",
+        "locuri": 4000,
+        "pret": 180,
+        "epuizat": false
+      }
+    ]
+  }
+}

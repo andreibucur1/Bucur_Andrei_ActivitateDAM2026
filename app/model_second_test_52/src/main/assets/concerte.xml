@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<festival nume="MuzicaDAM">
+    <concert id="1">
+        <artist>Smiley</artist>
+        <oras>Bucuresti</oras>
+        <locuri>5000</locuri>
+        <pret>150</pret>
+        <epuizat>false</epuizat>
+    </concert>
+    <concert id="2">
+        <artist>Vama</artist>
+        <oras>Cluj</oras>
+        <locuri>3000</locuri>
+        <pret>120.50</pret>
+        <epuizat>false</epuizat>
+    </concert>
+    <concert id="3">
+        <artist>Holograf</artist>
+        <oras>Iasi</oras>
+        <pret>90</pret>
+        <epuizat>true</epuizat>
+    </concert>
+    <concert id="4">
+        <artist>Carla's Dreams</artist>
+        <oras>Bucuresti</oras>
+        <locuri>8000</locuri>
+        <pret>250</pret>
+        <epuizat>true</epuizat>
+    </concert>
+    <concert id="5">
+        <artist>Subcarpati</artist>
+        <oras>Timisoara</oras>
+        <locuri>1500</locuri>
+        <pret>80</pret>
+        <epuizat>false</epuizat>
+    </concert>
+    <concert id="6">
+        <artist>Delia</artist>
+        <oras>Cluj</oras>
+        <locuri>2500</locuri>
+        <pret>200.75</pret>
+        <epuizat>false</epuizat>
+    </concert>
+    <concert id="7">
+        <artist>Irina Rimes</artist>
+        <oras>Bucuresti</oras>
+        <locuri>6000</locuri>
+        <pret>300</pret>
+        <epuizat>true</epuizat>
+    </concert>
+    <concert id="8">
+        <artist>The Motans</artist>
+        <oras>Constanta</oras>
+        <locuri>4000</locuri>
+        <pret>180</pret>
+        <epuizat>false</epuizat>
+    </concert>
+</festival>

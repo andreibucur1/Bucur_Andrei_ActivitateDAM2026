@@ -1,0 +1,70 @@
+{
+  "agentie": {
+    "-nume": "ImoDAM",
+    "apartament": [
+      {
+        "-id": "1",
+        "adresa": "Str. Victoriei 10",
+        "zona": "Centru",
+        "camere": 2,
+        "pret": 95000,
+        "mobilat": true
+      },
+      {
+        "-id": "2",
+        "adresa": "Bd. Iuliu Maniu 5",
+        "zona": "Militari",
+        "camere": 3,
+        "pret": 72000.50,
+        "mobilat": false
+      },
+      {
+        "-id": "3",
+        "adresa": "Str. Aviatorilor 22",
+        "zona": "Nord",
+        "camere": 4,
+        "pret": 210000,
+        "mobilat": true
+      },
+      {
+        "-id": "4",
+        "adresa": "Str. Florilor & Lalelelor 7",
+        "camere": 1,
+        "pret": 45000,
+        "mobilat": false
+      },
+      {
+        "-id": "5",
+        "adresa": "Calea Dorobanti 30",
+        "zona": "Centru",
+        "camere": 3,
+        "pret": 185500.75,
+        "mobilat": true
+      },
+      {
+        "-id": "6",
+        "adresa": "Str. Pacii 3",
+        "zona": "Militari",
+        "camere": 2,
+        "pret": 68000,
+        "mobilat": false
+      },
+      {
+        "-id": "7",
+        "adresa": "Bd. Unirii 15",
+        "zona": "Centru",
+        "camere": 5,
+        "pret": 320000,
+        "mobilat": true
+      },
+      {
+        "-id": "8",
+        "adresa": "Str. Teiului 8",
+        "zona": "Nord",
+        "camere": 2,
+        "pret": 99000.99,
+        "mobilat": true
+      }
+    ]
+  }
+}
